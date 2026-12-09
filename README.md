@@ -16,4 +16,4 @@ Penetration tester at Accenture with nearly 5 years in cybersecurity. I've teste
 
 **Certifications:** CEH Master, CEH (Theory & Practical), ISC2 CC, SC-200, AZ-900
 
-**Contact:** [Portfolio](https://raguladithiya-v.github.io) | [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) | raguladithiya.v@gmail.com
+**Contact:** [Portfolio](https://raguladithiya-v.github.io) | [LinkedIn](https://www.linkedin.com/in/ragul-adithiya-v-022854318) | raguladithiya.v@gmail.com
